@@ -2,7 +2,7 @@
 setlocal
 
 set TOOLS=..\Tools
-set SDCC_HOME=%TOOLS%\sdcc_430
+set SDCC_HOME=%TOOLS%\sdcc_460
 set PATH=%SDCC_HOME%\bin;%PATH%
 
 :: === max-allocs-per-node analysis ===

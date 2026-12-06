@@ -3,7 +3,7 @@
 HBIOS CP/M FAT Utility ("FAT.COM")
 
 Author: Wayne Warthen
-Updated: 27-Aug-2025
+Updated: 05-Dec-2026
 
 LICENSE:
 	GNU GPLv3 (see file LICENSE.txt)
@@ -45,7 +45,7 @@ typedef struct
 
 int bios_id;
 
-char * ErrTab[] =
+const char * const ErrTab[] =
 {
 	"Successful Completion",              // FR_OK
 	"Disk I/O Error",                     // FR_DISK_ERR
@@ -69,7 +69,7 @@ char * ErrTab[] =
 	"Invalid Parameter"                   // FR_INVALID_PARAMETER
 };
 
-char * BiosName[] =
+const char * const BiosName[] =
 {
 	"Unknown",
 	"RomWBW HBIOS",
@@ -107,8 +107,8 @@ int Error(FRESULT fr)
 int Usage(void)
 {
 	printf(
-		"\nCP/M FAT Utility v1.2, 27-Aug-2025 [%s]"
-		"\nCopyright (C) 2019-25, Wayne Warthen, GNU GPL v3"
+		"\nCP/M FAT Utility v1.3, 5-Dec-2026 [%s]"
+		"\nCopyright (C) 2019-26, Wayne Warthen, GNU GPL v3"
 		"\n"
 		"\nUsage: FAT <cmd> <parms>"
 		"\n  FAT DIR <path>"
